@@ -12,6 +12,7 @@
 </a>
 
 <!-- Made with [OSS Insight](https://ossinsight.io/) -->
+## Contribuições
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pedrordrigues&theme=tokyonight)](https://git.io/streak-stats)
 
